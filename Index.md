@@ -5,3 +5,6 @@ All solved problems organized by pattern/category.
 
 ## sorting
 - [Group Anagrams](./LeetCode/Medium/Group%20Anagrams) - *Medium*
+
+## Heap / Priority Queue
+- [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
