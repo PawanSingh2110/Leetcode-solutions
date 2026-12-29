@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Heap / Priority Queue
 - [Kth Largest Element in an Array](./LeetCode/Medium/Kth%20Largest%20Element%20in%20an%20Array) - *Medium*
+
+## Uncategorized
+- [Duplicate Emails](./LeetCode/Easy/Duplicate%20Emails) - *Easy*
