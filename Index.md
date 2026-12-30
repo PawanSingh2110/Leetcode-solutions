@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Duplicate Emails](./LeetCode/Easy/Duplicate%20Emails) - *Easy*
+
+## Arrays & Hashing
+- [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
