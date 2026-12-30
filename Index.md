@@ -13,4 +13,5 @@ All solved problems organized by pattern/category.
 - [Duplicate Emails](./LeetCode/Easy/Duplicate%20Emails) - *Easy*
 
 ## Arrays & Hashing
+- [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) - *Easy*
 - [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
