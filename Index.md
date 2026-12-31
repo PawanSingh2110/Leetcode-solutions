@@ -16,3 +16,6 @@ All solved problems organized by pattern/category.
 - [Minimum Operations to Reach Target Array](./LeetCode/Medium/Minimum%20Operations%20to%20Reach%20Target%20Array) - *Medium*
 - [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) - *Easy*
 - [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
+
+## Graph
+- [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
