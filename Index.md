@@ -19,3 +19,6 @@ All solved problems organized by pattern/category.
 
 ## Graph
 - [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) - *Easy*
+
+## binarry search
+- [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
