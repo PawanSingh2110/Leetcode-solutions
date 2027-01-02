@@ -25,3 +25,6 @@ All solved problems organized by pattern/category.
 
 ## Nestedloops
 - [3Sum](./LeetCode/Medium/3Sum) - *Medium*
+
+## String
+- [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) - *Easy*
