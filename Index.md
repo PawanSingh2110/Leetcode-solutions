@@ -22,3 +22,6 @@ All solved problems organized by pattern/category.
 
 ## binarry search
 - [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
+
+## Nestedloops
+- [3Sum](./LeetCode/Medium/3Sum) - *Medium*
